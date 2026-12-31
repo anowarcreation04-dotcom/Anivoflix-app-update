@@ -4,5 +4,7 @@
   "apk": "https://github.com/anowarcreation04-dotcom/Anivoflix-app-update/releases/latest/download/AnivoFlixTV.apk",
   "title": "নতুন আপডেট এসেছে",
   "message": "নতুন ভার্সন নামিয়ে নিন",
-  "force": false
+  "force": false,
+  "telegram": "https://t.me/Anivoflix",
+  "whatsapp": "https://chat.whatsapp.com/HRJlZIXgdFMLI2hlP7TTIY?s=cl&p=a&iam=2"
 }
