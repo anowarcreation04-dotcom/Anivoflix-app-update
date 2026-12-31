@@ -1,0 +1,8 @@
+{
+  "show": true,
+  "versionCode": 11,
+  "apk": "https://github.com/anowarcreation04-dotcom/Anivoflix-app-update/releases/latest/download/app-debug.apk",
+  "title": "নতুন আপডেট এসেছে",
+  "message": "নতুন ভার্সন নামিয়ে নিন",
+  "force": false
+}
